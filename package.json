@@ -5,7 +5,10 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+    "test": "jest --coverage"
+  },
+  "jest": {
+    "collectCoverageFrom": ["src/*.js"]
   },
   "author": "",
   "license": "MIT",
