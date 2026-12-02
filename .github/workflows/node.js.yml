@@ -26,4 +26,5 @@ jobs:
         run: npm test -- --coverage
 
       - name: Send coverage to Coveralls
+        if: ${{ !cancelled() }}
         uses: coverallsapp/github-action@v2
