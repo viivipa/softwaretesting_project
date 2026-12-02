@@ -1,6 +1,6 @@
 import add from '../src/add.js';
 
-describe('add', () => {
+describe('add - Part 1 plan tests', () => {
     test('adds two positive numbers', () => {
         expect(add(4, 5)).toBe(9); //Odotus: add(4,5) palauttaa 9
     });
@@ -18,14 +18,14 @@ describe('add', () => {
     });
 
     test('adds two negative numbers', () => {
-        expect(add(-3, -7)).toThrow(TypeError); //Odotus: add(-3,-7) palauttaa TypeError
+        expect(add(-3, -7)).toBe(0); //Odotus: verkkokaupassa summa ei saa olla negatiivinen
     });
 
     test('adds char and positive number', () => {
-        expect(add('A', 3)).toThrow('Invalid input'); //Odotus: add('a',5) palauttaa invalid input
+        expect(() => add('A', 2)).toThrow('Invalid input'); //Odotus: add('A',2) palauttaa invalid input
     });
 
     test('adds string and positive number', () => {
-        expect(add('pöö', 3)).toThrow('Invalid input'); //Odotus: add('pöö',5) palauttaa invalid input
+        expect(() => add('pöö', 3)).toThrow('Invalid input'); //Odotus: add('pöö',3) palauttaa invalid input
     });
 });
