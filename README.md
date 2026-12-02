@@ -1,5 +1,7 @@
 # Student template
 
+[![Coverage Status](https://coveralls.io/repos/github/viivipa/softwaretesting_project/badge.svg?branch=main)](https://coveralls.io/github/viivipa/softwaretesting_project?branch=main)
+
 ## Purpose of this repository
 
 This is a project template for students participating in Software Testing course
