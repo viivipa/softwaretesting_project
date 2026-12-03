@@ -85,6 +85,6 @@ describe('difference', () => {
     const result = Difference(arrayWithUndefined, arrayWithUndefined2);
     expect(result).toEqual([1, 2]);
   });
-  
+
 });
 
