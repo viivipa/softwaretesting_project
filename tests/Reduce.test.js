@@ -19,7 +19,7 @@ const fishProducts = [
         ];
 
 // testit reduce-funktiolle
-describe('reduce - Part 1 plan tests', () => {
+describe('reduce', () => {
     test('calculates shopping cart total', () => {
         const total = reduce(cart, (sum, item) => sum + item.price * item.quantity, 0);
         expect(total).toBe(18); // Odotus: 1 € × 2 + 8 € × 2 = 18 €

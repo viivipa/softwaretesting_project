@@ -5,7 +5,7 @@ import ceil from '../src/ceil.js';
 // kahden desimaalin tarkkuudella.
 // verkkokaupassa negatiivisia lukuja ei sallita
 
-describe('ceil - Part 1 plan tests', () => {
+describe('ceil', () => {
     test('rounds up a positive number with 2 decimal', () => {
         expect(ceil(4.006, 2)).toBe(4.01); //Odotus: ceil(4.006, 2) palauttaa 4.01
     });
