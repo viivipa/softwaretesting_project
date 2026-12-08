@@ -23,7 +23,7 @@ describe('ceil - Part 1 plan tests', () => {
     });
 
     test('rounds up a positive number with 2 decimal', () => {
-        expect(ceil(0.002, 2)).toBe(0.01); //Odotus: ceil(0.001, 2) palauttaa 0.01
+        expect(ceil(0.002, 2)).toBe(0.01); //Odotus: ceil(0.002, 2) palauttaa 0.01
     });
 
     test('rounds up a positive number with 2 decimal', () => {
