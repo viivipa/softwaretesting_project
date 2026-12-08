@@ -112,3 +112,4 @@ describe('toNumber', () => {
     expect(result).toBe(10);
   });
 });
+
