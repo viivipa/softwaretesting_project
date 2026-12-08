@@ -1,6 +1,8 @@
 import add from '../src/add.js';
 
-describe('add - Part 1 plan tests', () => {
+// Tämän funktion yksikkötestit suunniteltu part 1 vaiheessa
+
+describe('add', () => {
     test('adds two positive numbers', () => {
         expect(add(4, 5)).toBe(9); //Odotus: add(4,5) palauttaa 9
     });

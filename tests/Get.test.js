@@ -56,7 +56,7 @@ const cart = {
 };
 
 //testit get-funktiolle
-describe('get – Part 1 plan tests', () => {
+describe('get', () => {
     test('returns product name', () => {
         expect(get(products[0], 'name')).toBe('Porkkana');
     });

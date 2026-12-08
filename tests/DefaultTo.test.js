@@ -5,7 +5,7 @@ import defaultTo from '../src/defaultTo.js';
 // jos arvo puuttuu (esim. tuottaja jätti kategorian tyhjäksi, skenaario 4),
 // käytetään oletusarvoa. Oikeita arvoja (myös 0 ja '') ei saa korvata.
 
-describe('defaultTo - unit tests', () => {
+describe('defaultTo', () => {
 
     describe('missing values (default value is returned)', () => {
         test('returns default value when value is undefined', () => {
